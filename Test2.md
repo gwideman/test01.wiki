@@ -52,58 +52,53 @@ Specific design files in EAGLE format can be downloaded [[here|https://github.co
 All pins can be used as digital input / output (GPIO)
 
 <table><tbody>
-<tr><th>IO 
-IO pin</th><th>A/D</th><th>I²C</th><th>PP
-Si</th><th>PP
-So</th><th>5V</th><th>Co
-mp.</th><th>Pr
-og.</th><th>PIC pin</th><th>PIC function</th></tr>
-<tr><td>1</td><td></td><td>DA1</td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>31</td><td>SDA2/RP10/GD4/CN17/RF4</td></tr>
-<tr><td>2</td><td></td><td>CL1</td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>32</td><td>SCL2/RP17/GD5/CN18/RF5</td></tr>
-<tr><td>3</td><td></td><td></td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>42</td><td>RTCC/DMLN/RP2/CN53/RD8</td></tr>
-<tr><td>4</td><td></td><td>DA0</td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>43</td><td>DPLN/SDA1/RP4/GD8/CN54/RD9</td></tr>
-<tr><td>5</td><td></td><td>CL0</td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>44</td><td>SCL1/RP3/GD6/CN55/RD10</td></tr>
-<tr><td>6</td><td></td><td></td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>45</td><td>RP12/GD7/CN56/RD11</td></tr>
-<tr><td>7</td><td></td><td></td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>46</td><td>DMH/RP11/INT0/CN49/RD0</td></tr>
-<tr><td>8</td><td></td><td></td><td></td><td></td><td></td><td>3D</td><td></td><td>47</td><td>SOSCI/C3IND/CN1/RC13</td></tr>
-<tr><td>9</td><td></td><td></td><td>Y</td><td></td><td></td><td>3C</td><td></td><td>48</td><td>SOSCO/SCLKI/T1CK/C3INC/RPI37/CN0/RC14</td></tr>
-<tr><td>10</td><td></td><td></td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>49</td><td>VCPCON/RP24/GD9/VBUSCHG/CN50/RD1</td></tr>
-<tr><td>11</td><td></td><td></td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>50</td><td>DPH/RP23/CN51/RD2</td></tr>
-<tr><td>12</td><td></td><td></td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>51</td><td>RP22/GEN/CN52/RD3</td></tr>
-<tr><td>13</td><td></td><td></td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>52</td><td>RP25/GCLK/CN13/RD4</td></tr>
-<tr><td>14</td><td></td><td></td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>53</td><td>RP20/GPWR/CN14/RD5</td></tr>
-<tr><td>15</td><td></td><td></td><td></td><td></td><td></td><td>3B</td><td></td><td>54</td><td>C3INB/CN15/RD6</td></tr>
-<tr><td>16</td><td></td><td></td><td></td><td></td><td></td><td>3A</td><td></td><td>55</td><td>C3INA/SESSEND/CN16/RD7</td></tr>
-<tr><td>17</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>58</td><td>GD10/VBUSST/VCMPST1/VBUSVLD/CN68/RF0</td></tr>
-<tr><td>18</td><td></td><td></td><td></td><td></td><td>Y</td><td></td><td></td><td>59</td><td>GD11/VCMPST2/SESSVLD/CN69/RF1</td></tr>
-<tr><td>19</td><td></td><td></td><td></td><td></td><td>Y</td><td></td><td></td><td>60</td><td>GD0/CN58/RE0</td></tr>
-<tr><td>20</td><td></td><td></td><td></td><td></td><td>Y</td><td></td><td></td><td>61</td><td>GD1/CN59/RE1</td></tr>
-<tr><td>21</td><td></td><td></td><td></td><td></td><td>Y</td><td></td><td></td><td>62</td><td>GD2/CN60/RE2</td></tr>
-<tr><td>22</td><td></td><td></td><td></td><td></td><td>Y</td><td></td><td></td><td>63</td><td>GD3/CN61/RE3</td></tr>
-<tr><td>23</td><td></td><td></td><td></td><td></td><td>Y</td><td></td><td></td><td>64</td><td>HSYNC/CN62/RE4</td></tr>
-<tr><td>24</td><td></td><td></td><td></td><td></td><td>Y</td><td></td><td></td><td>1</td><td>VSYNC/CN63/RE5</td></tr>
-<tr><td>25</td><td></td><td>CL2</td><td></td><td></td><td>Y</td><td></td><td></td><td>2</td><td>GD12/SCL3/CN64/RE6</td></tr>
-<tr><td>26</td><td></td><td>DA2</td><td></td><td></td><td>Y</td><td></td><td></td><td>3</td><td>GD13/SDA3/CN65/RE7</td></tr>
-<tr><td>27</td><td></td><td></td><td>Y</td><td>Y</td><td></td><td>1D</td><td></td><td>4</td><td>C1IND/RP21/CN8/RG6</td></tr>
-<tr><td>28</td><td></td><td></td><td>Y</td><td>Y</td><td></td><td>1C</td><td></td><td>5</td><td>C1INC/RP26/CN9/RG7</td></tr>
-<tr><td>29</td><td></td><td></td><td>Y</td><td>Y</td><td></td><td>2D</td><td></td><td>6</td><td>C2IND/RP19/GD14/CN10/RG8</td></tr>
-<tr><td>30</td><td></td><td></td><td>Y</td><td>Y</td><td></td><td>2C</td><td></td><td>8</td><td>C2INC/RP27/GD15/CN11/RG9</td></tr>
-<tr><td>31</td><td>Y</td><td></td><td>Y</td><td>Y</td><td></td><td>1A</td><td>C3</td><td>11</td><td>PGEC3/AN5/C1INA/VBUSON/RP18/CN7/RB5</td></tr>
-<tr><td>32</td><td>Y</td><td></td><td>Y</td><td>Y</td><td></td><td>1B</td><td>D3</td><td>12</td><td>PGED3/AN4/C1INB/USBOEN/RP28/CN6/RB4</td></tr>
-<tr><td>33</td><td>Y</td><td></td><td></td><td></td><td></td><td>2A</td><td></td><td>13</td><td>AN3/C2INA/VPIO/CN5/RB3</td></tr>
-<tr><td>34</td><td>Y</td><td></td><td>Y</td><td>Y</td><td></td><td>2B</td><td></td><td>14</td><td>AN2/C2INB/VMIO/RP13/CN4/RB2</td></tr>
-<tr><td>35</td><td>Y (ref +)</td><td></td><td>Y</td><td>Y</td><td></td><td></td><td>C1</td><td>15</td><td>PGEC1/AN1/VREF-/RP1/CN3/RB1</td></tr>
-<tr><td>36</td><td>Y (ref -)</td><td></td><td>Y</td><td>Y</td><td></td><td></td><td>D1</td><td>16</td><td>PGED1/AN0/VREF+/RP0/CN2/RB0</td></tr>
-<tr><td>37</td><td>Y</td><td></td><td>Y</td><td>Y</td><td></td><td></td><td>C2</td><td>17</td><td>PGEC2/AN6/RP6/CN24/RB6</td></tr>
-<tr><td>38</td><td>Y</td><td></td><td>Y</td><td>Y</td><td></td><td></td><td>D2</td><td>18</td><td>PGED2/AN7/RP7/RCV/CN25/RB7</td></tr>
-<tr><td>39</td><td>Y</td><td></td><td>Y</td><td>Y</td><td></td><td></td><td></td><td>21</td><td>AN8/RP8/CN26/RB8</td></tr>
-<tr><td>40</td><td>Y</td><td></td><td>Y</td><td>Y</td><td></td><td></td><td></td><td>22</td><td>AN9/RP9/CN27/RB9</td></tr>
-<tr><td>41</td><td>Y</td><td></td><td></td><td></td><td></td><td></td><td></td><td>23</td><td>TMS/CVREF/AN10/CN28/RB10</td></tr>
-<tr><td>42</td><td>Y</td><td></td><td></td><td></td><td></td><td></td><td></td><td>24</td><td>TDO/AN11/CN29/RB11</td></tr>
-<tr><td>43</td><td>Y</td><td></td><td></td><td></td><td></td><td></td><td></td><td>27</td><td>TCK/AN12/CTEDG2/CN30/RB12</td></tr>
-<tr><td>44</td><td>Y</td><td></td><td></td><td></td><td></td><td></td><td></td><td>28</td><td>TDI/AN13/CTEDG1/CN31/RB13</td></tr>
-<tr><td>45</td><td>Y</td><td></td><td>Y</td><td>Y</td><td></td><td></td><td></td><td>29</td><td>AN14/CTPLS/RP14/CN32/RB14</td></tr>
-<tr><td>46</td><td>Y</td><td></td><td>Y</td><td>Y</td><td></td><td></td><td></td><td>30</td><td>AN15/RP29/REFO/CN12/RB15</td></tr>
-<tr><td>stat LED / boot</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>39</td><td>OSCI/CLKI/CN23/RC12</td></tr>
-<tr><td>mclr</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Vpp</td><td>7</td><td>MCLR</td></tr>
+<tr><th><sub>IOIO pin</th><th><sub>A/D</th><th><sub>I²C</th><th><sub>PPSi</th><th><sub>PPSo</th><th><sub>5V</th><th><sub>Comp.</th><th><sub>Prog.</th><th><sub>PIC pin</th><th><sub>PIC function</th></tr>
+<tr><td><sub>1</td><td><sub></td><td><sub>DA1</td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>31</td><td><sub>SDA2/RP10/GD4/CN17/RF4</td></tr>
+<tr><td><sub>2</td><td><sub></td><td><sub>CL1</td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>32</td><td><sub>SCL2/RP17/GD5/CN18/RF5</td></tr>
+<tr><td><sub>3</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>42</td><td><sub>RTCC/DMLN/RP2/CN53/RD8</td></tr>
+<tr><td><sub>4</td><td><sub></td><td><sub>DA0</td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>43</td><td><sub>DPLN/SDA1/RP4/GD8/CN54/RD9</td></tr>
+<tr><td><sub>5</td><td><sub></td><td><sub>CL0</td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>44</td><td><sub>SCL1/RP3/GD6/CN55/RD10</td></tr>
+<tr><td><sub>6</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>45</td><td><sub>RP12/GD7/CN56/RD11</td></tr>
+<tr><td><sub>7</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>46</td><td><sub>DMH/RP11/INT0/CN49/RD0</td></tr>
+<tr><td><sub>8</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>3D</td><td><sub></td><td><sub>47</td><td><sub>SOSCI/C3IND/CN1/RC13</td></tr>
+<tr><td><sub>9</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>3C</td><td><sub></td><td><sub>48</td><td><sub>SOSCO/SCLKI/T1CK/C3INC/RPI37/CN0/RC14</td></tr>
+<tr><td><sub>10</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>49</td><td><sub>VCPCON/RP24/GD9/VBUSCHG/CN50/RD1</td></tr>
+<tr><td><sub>11</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>50</td><td><sub>DPH/RP23/CN51/RD2</td></tr>
+<tr><td><sub>12</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>51</td><td><sub>RP22/GEN/CN52/RD3</td></tr>
+<tr><td><sub>13</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>52</td><td><sub>RP25/GCLK/CN13/RD4</td></tr>
+<tr><td><sub>14</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>53</td><td><sub>RP20/GPWR/CN14/RD5</td></tr>
+<tr><td><sub>15</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>3B</td><td><sub></td><td><sub>54</td><td><sub>C3INB/CN15/RD6</td></tr>
+<tr><td><sub>16</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>3A</td><td><sub></td><td><sub>55</td><td><sub>C3INA/SESSEND/CN16/RD7</td></tr>
+<tr><td><sub>17</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>58</td><td><sub>GD10/VBUSST/VCMPST1/VBUSVLD/CN68/RF0</td></tr>
+<tr><td><sub>18</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>59</td><td><sub>GD11/VCMPST2/SESSVLD/CN69/RF1</td></tr>
+<tr><td><sub>19</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>60</td><td><sub>GD0/CN58/RE0</td></tr>
+<tr><td><sub>20</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>61</td><td><sub>GD1/CN59/RE1</td></tr>
+<tr><td><sub>21</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>62</td><td><sub>GD2/CN60/RE2</td></tr>
+<tr><td><sub>22</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>63</td><td><sub>GD3/CN61/RE3</td></tr>
+<tr><td><sub>23</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>64</td><td><sub>HSYNC/CN62/RE4</td></tr>
+<tr><td><sub>24</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>1</td><td><sub>VSYNC/CN63/RE5</td></tr>
+<tr><td><sub>25</td><td><sub></td><td><sub>CL2</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>2</td><td><sub>GD12/SCL3/CN64/RE6</td></tr>
+<tr><td><sub>26</td><td><sub></td><td><sub>DA2</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>3</td><td><sub>GD13/SDA3/CN65/RE7</td></tr>
+<tr><td><sub>27</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub>1D</td><td><sub></td><td><sub>4</td><td><sub>C1IND/RP21/CN8/RG6</td></tr>
+<tr><td><sub>28</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub>1C</td><td><sub></td><td><sub>5</td><td><sub>C1INC/RP26/CN9/RG7</td></tr>
+<tr><td><sub>29</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub>2D</td><td><sub></td><td><sub>6</td><td><sub>C2IND/RP19/GD14/CN10/RG8</td></tr>
+<tr><td><sub>30</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub>2C</td><td><sub></td><td><sub>8</td><td><sub>C2INC/RP27/GD15/CN11/RG9</td></tr>
+<tr><td><sub>31</td><td><sub>Y</td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub>1A</td><td><sub>C3</td><td><sub>11</td><td><sub>PGEC3/AN5/C1INA/VBUSON/RP18/CN7/RB5</td></tr>
+<tr><td><sub>32</td><td><sub>Y</td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub>1B</td><td><sub>D3</td><td><sub>12</td><td><sub>PGED3/AN4/C1INB/USBOEN/RP28/CN6/RB4</td></tr>
+<tr><td><sub>33</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>2A</td><td><sub></td><td><sub>13</td><td><sub>AN3/C2INA/VPIO/CN5/RB3</td></tr>
+<tr><td><sub>34</td><td><sub>Y</td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub>2B</td><td><sub></td><td><sub>14</td><td><sub>AN2/C2INB/VMIO/RP13/CN4/RB2</td></tr>
+<tr><td><sub>35</td><td><sub>Y (ref +)</td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>C1</td><td><sub>15</td><td><sub>PGEC1/AN1/VREF-/RP1/CN3/RB1</td></tr>
+<tr><td><sub>36</td><td><sub>Y (ref -)</td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>D1</td><td><sub>16</td><td><sub>PGED1/AN0/VREF+/RP0/CN2/RB0</td></tr>
+<tr><td><sub>37</td><td><sub>Y</td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>C2</td><td><sub>17</td><td><sub>PGEC2/AN6/RP6/CN24/RB6</td></tr>
+<tr><td><sub>38</td><td><sub>Y</td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>D2</td><td><sub>18</td><td><sub>PGED2/AN7/RP7/RCV/CN25/RB7</td></tr>
+<tr><td><sub>39</td><td><sub>Y</td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub></td><td><sub>21</td><td><sub>AN8/RP8/CN26/RB8</td></tr>
+<tr><td><sub>40</td><td><sub>Y</td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub></td><td><sub>22</td><td><sub>AN9/RP9/CN27/RB9</td></tr>
+<tr><td><sub>41</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>23</td><td><sub>TMS/CVREF/AN10/CN28/RB10</td></tr>
+<tr><td><sub>42</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>24</td><td><sub>TDO/AN11/CN29/RB11</td></tr>
+<tr><td><sub>43</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>27</td><td><sub>TCK/AN12/CTEDG2/CN30/RB12</td></tr>
+<tr><td><sub>44</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>28</td><td><sub>TDI/AN13/CTEDG1/CN31/RB13</td></tr>
+<tr><td><sub>45</td><td><sub>Y</td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub></td><td><sub>29</td><td><sub>AN14/CTPLS/RP14/CN32/RB14</td></tr>
+<tr><td><sub>46</td><td><sub>Y</td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub></td><td><sub>30</td><td><sub>AN15/RP29/REFO/CN12/RB15</td></tr>
+<tr><td><sub>stat LED / boot</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>39</td><td><sub>OSCI/CLKI/CN23/RC12</td></tr>
+<tr><td><sub>mclr</td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub></td><td><sub>Vpp</td><td><sub>7</td><td><sub>MCLR</td></tr>
 </tbody></table>
