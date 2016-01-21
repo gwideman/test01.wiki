@@ -52,7 +52,12 @@ Specific design files in EAGLE format can be downloaded [[here|https://github.co
 All pins can be used as digital input / output (GPIO)
 
 <table><tbody>
-<tr><th>IOIO pin</th><th>A/D</th><th>I²C</th><th>PPSi</th><th>PPSo</th><th>5V</th><th>Comp.</th><th>Prog.</th><th>PIC pin</th><th>PIC function</th></tr>
+<tr><th>IO 
+IO pin</th><th>A/D</th><th>I²C</th><th>PP
+Si</th><th>PP
+So</th><th>5V</th><th>Co
+mp.</th><th>Pr
+og.</th><th>PIC pin</th><th>PIC function</th></tr>
 <tr><td>1</td><td></td><td>DA1</td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>31</td><td>SDA2/RP10/GD4/CN17/RF4</td></tr>
 <tr><td>2</td><td></td><td>CL1</td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>32</td><td>SCL2/RP17/GD5/CN18/RF5</td></tr>
 <tr><td>3</td><td></td><td></td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>42</td><td>RTCC/DMLN/RP2/CN53/RD8</td></tr>
