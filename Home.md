@@ -20,11 +20,11 @@ Content Cell  | Content Cell
 All pins can be used as digital input / output (GPIO)
 
 <table style="font-size: 10px"><tbody>
-<tr><th>IOIO pin</th><th>A/D</th><th>I²C</th><th>PPSi</th><th>PPSo</th><th>5V</th><th>Comp.</th><th>Prog.</th><th>PIC pin</th><th>PIC function</th></tr>
-<tr><td>1</td><td></td><td>DA1</td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>31</td><td>SDA2/RP10/GD4/CN17/RF4</td></tr>
-<tr><td>2</td><td></td><td>CL1</td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>32</td><td>SCL2/RP17/GD5/CN18/RF5</td></tr>
-<tr><td>3</td><td></td><td></td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>42</td><td>RTCC/DMLN/RP2/CN53/RD8</td></tr>
-<tr><td>4</td><td></td><td>DA0</td><td>Y</td><td>Y</td><td>Y</td><td></td><td></td><td>43</td><td>DPLN/SDA1/RP4/GD8/CN54/RD9</td></tr>
+<tr><td><sub>IOIO pin</th><td><sub>A/D</th><td><sub>I²C</th><td><sub>PPSi</th><td><sub>PPSo</th><td><sub>5V</th><td><sub>Comp.</th><td><sub>Prog.</th><td><sub>PIC pin</th><td><sub>PIC function</th></tr>
+<tr><td><sub>1</td><td><sub></td><td><sub>DA1</td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>31</td><td><sub>SDA2/RP10/GD4/CN17/RF4</td></tr>
+<tr><td><sub>2</td><td><sub></td><td><sub>CL1</td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>32</td><td><sub>SCL2/RP17/GD5/CN18/RF5</td></tr>
+<tr><td><sub>3</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>42</td><td><sub>RTCC/DMLN/RP2/CN53/RD8</td></tr>
+<tr><td><sub>4</td><td><sub></td><td><sub>DA0</td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>43</td><td><sub>DPLN/SDA1/RP4/GD8/CN54/RD9</td></tr>
 </tbody>
 </table>
 
