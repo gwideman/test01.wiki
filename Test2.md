@@ -52,8 +52,7 @@ Specific design files in EAGLE format can be downloaded [[here|https://github.co
 All pins can be used as digital input / output (GPIO)
 
 <table><tbody>
-<tr><th><sub>IO 
-IO pin</th><th><sub>A/D</th><th><sub>I²C</th><th><sub>PP
+<tr><th><sub>IOIO pin</th><th><sub>A/D</th><th><sub>I²C</th><th><sub>PP
 Si</th><th><sub>PP
 So</th><th><sub>5V</th><th><sub>Co
 mp.</th><th><sub>Pr
