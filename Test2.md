@@ -52,11 +52,7 @@ Specific design files in EAGLE format can be downloaded [[here|https://github.co
 All pins can be used as digital input / output (GPIO)
 
 <table><tbody>
-<tr><th><sub>IOIO pin</th><th><sub>A/D</th><th><sub>I²C</th><th><sub>PP
-Si</th><th><sub>PP
-So</th><th><sub>5V</th><th><sub>Co
-mp.</th><th><sub>Pr
-og.</th><th><sub>PIC pin</th><th><sub>PIC function</th></tr>
+<tr><th><sub>IOIO pin</th><th><sub>A/D</th><th><sub>I²C</th><th><sub>PP<br>Si</th><th><sub>PP<br>So</th><th><sub>5V</th><th><sub>Co<br>mp.</th><th><sub>Pr<br>og.</th><th><sub>PIC pin</th><th><sub>PIC function</th></tr>
 <tr><td><sub>1</td><td><sub></td><td><sub>DA1</td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>31</td><td><sub>SDA2/RP10/GD4/CN17/RF4</td></tr>
 <tr><td><sub>2</td><td><sub></td><td><sub>CL1</td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>32</td><td><sub>SCL2/RP17/GD5/CN18/RF5</td></tr>
 <tr><td><sub>3</td><td><sub></td><td><sub></td><td><sub>Y</td><td><sub>Y</td><td><sub>Y</td><td><sub></td><td><sub></td><td><sub>42</td><td><sub>RTCC/DMLN/RP2/CN53/RD8</td></tr>
